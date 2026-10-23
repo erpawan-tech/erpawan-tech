@@ -16,7 +16,7 @@ I am an Electronics and Communication Engineering student with strong interest i
 
 **Hardware & Embedded**
 
-* Arduino
+* Arduino,ESP32,STM32
 * Embedded Systems
 * IoT Systems
 * Sensor Integration
