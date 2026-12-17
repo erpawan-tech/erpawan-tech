@@ -63,11 +63,31 @@ I build hardware–software systems: firmware in C/C++ for microcontrollers, sen
 
 ## 🚀 Projects
 
+### Embedded firmware and measurement
+
 | Project | Built with | What it does |
 | --- | --- | --- |
-| **Bluetooth Controlled RC Car** | Arduino, HC-05 Bluetooth module | Drives an RC car from a smartphone over Bluetooth, with real-time control |
-| **IoT Home Automation** | Microcontroller, sensors | Switches home appliances remotely, with sensor-driven automation logic |
-| **Temperature Monitoring System** | Microcontroller, temperature sensor | Shows live temperature readings and raises alerts |
+| [**SCT-013-030 current monitor**](https://github.com/erpawan-tech/Current-sensor-sct-013-030-) | ESP32-S3, ESP-IDF, FreeRTOS, SSD1315 OLED | 3-channel true-RMS AC current measurement with calibration, bench test report and hardware review |
+| [**HLK-LD2451 radar dashboard**](https://github.com/erpawan-tech/HLK-LD2451-Radar) | ESP32, FreeRTOS, WebSocket | 24 GHz radar parser on a dedicated core with a live 20 Hz web radar view |
+| [**A7670C LTE antenna test**](https://github.com/erpawan-tech/GSM-A7670C-Antenna-test) | ESP32-S3, AT commands, Python | Measured antenna comparison per LTE band (+9.5 dB on band 3) with logging tools |
+| [**ESP32 air-quality monitor**](https://github.com/erpawan-tech/ESP32-Environmental-Monitoring-System) | ESP32, MQ-7, MH-Z19B, PMS7003 | CO, CO2 and particulate logger: 8 days of 24x7 data with analysis |
+| [**ESP32 BME688 IoT dashboard**](https://github.com/erpawan-tech/ESP32-BME688-IoT-Dashboard) | ESP32, BME688, MPU6050, HC-SR04 | Environmental and motion sensor node with a live IoT dashboard |
+
+### Hardware design
+
+| Project | Built with | What it does |
+| --- | --- | --- |
+| [**ZMPT101B to ESP32 protection**](https://github.com/erpawan-tech/ZMPT101B-to-ESP32-connection) | LTspice | Schottky clamp and RC filter for an AC voltage sensor on an ESP32 ADC |
+| [**Parametric FreeCAD enclosures**](https://github.com/erpawan-tech/free-cad) | FreeCAD, Python | Waterproof IP enclosure with gasket and cable glands, STEP/STL generated from parameters |
+| [**UPS V2 cover**](https://github.com/erpawan-tech/UPS-V2) | FreeCAD, KiCad | 3D-printable stacked cover for a 3x18650 UPS board |
+
+### IoT and applications
+
+| Project | Built with | What it does |
+| --- | --- | --- |
+| [**3-phase energy monitor dashboard**](https://github.com/erpawan-tech/energy-monitor-dashboardv4) | JavaScript, MQTT over WebSocket | Live V, I, P, PF and link health of an ESP32 + LTE energy monitor |
+| [**Smart mirror with AI assistant**](https://github.com/erpawan-tech/Smart-mirror-with-AI-Assistant) | Raspberry Pi 4, MagicMirror², Python | Mirror display with a voice assistant backed by an LLM |
+| [**Bluetooth RC car**](https://github.com/erpawan-tech/RC-Car-Controlled-via-Bluetooth) | Arduino UNO, HC-05, L293D | Smartphone-controlled four-motor car |
 
 ---
 
