@@ -2,14 +2,14 @@
 <h3 align="center">Embedded Systems · IoT · PCB Design</h3>
 
 <p align="center">
-Electronics &amp; Communication Engineer from Lucknow, India.<br>
+Electronics &amp; Communication Engineer based in Delhi, India.<br>
 I build hardware–software systems: firmware in C/C++ for microcontrollers, sensor drivers, wireless links and the PCBs they run on.
 </p>
 
 <p align="center">
   <a href="https://pawan-singh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/pawan-singh-997145309"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:erpawansingh.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=erpawansingh.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -75,7 +75,7 @@ I build hardware–software systems: firmware in C/C++ for microcontrollers, sen
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=erpawan-tech&show_icons=true&theme=tokyonight&hide_border=true" alt="Pawan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erpawan-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=erpawan-tech&layout=compact&theme=tokyonight&hide_border=true&hide=makefile" alt="Top languages" />
 </p>
 
 ---
@@ -84,5 +84,5 @@ I build hardware–software systems: firmware in C/C++ for microcontrollers, sen
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pawan-singh-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pawan-singh-997145309)
-[![Email](https://img.shields.io/badge/Email-erpawansingh.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erpawansingh.work@gmail.com)
-![Location](https://img.shields.io/badge/Location-Lucknow%2C_India-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![Email](https://img.shields.io/badge/Email-erpawansingh.work%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=erpawansingh.work@gmail.com)
+![Location](https://img.shields.io/badge/Location-Delhi%2C_India-4B5563?style=for-the-badge&logo=googlemaps&logoColor=white)
